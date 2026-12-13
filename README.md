@@ -1,4 +1,4 @@
-# Jake Overton
+# Jake 
 
 ## Security research
 
